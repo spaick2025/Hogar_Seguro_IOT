@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">HogarSeguro</string>
+    <string name="nav_inicio">Inicio</string>
+    <string name="nav_sensores">Sensores</string>
+    <string name="nav_control">Control</string>
+    <string name="nav_perfil">Perfil</string>
+</resources>
